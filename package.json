@@ -45,7 +45,7 @@
     "playwright": "^1.60.0"
   },
   "devDependencies": {
-    "@types/node": "^25.6.2",
+    "@types/node": "^26.1.0",
     "@typescript/native-preview": "7.0.0-dev.20260612.1",
     "bumpp": "^11.1.0",
     "publint": "^0.3.15",
